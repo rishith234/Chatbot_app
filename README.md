@@ -1,3 +1,4 @@
+# Live Demo - https://chatbot-app-tau-nine.vercel.app/
 # Glass-AI – Multimodal RAG Chatbot
 
 Glass-AI is a multimodal chatbot built with Next.js, the Vercel AI SDK, Groq LLMs, and Supabase pgvector. It combines Retrieval-Augmented Generation (RAG) with image understanding, allowing users to ask questions, upload PDFs as a knowledge source, and interact with images through a single chat interface.
